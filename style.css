@@ -1,0 +1,203 @@
+/* --- Global Styles --- */
+:root {
+    --primary-color: #f7b731; /* Canary Yellow */
+    --secondary-color: #2e3192; /* Darker blue */
+    --accent-color: #fca311;
+    --text-color: #333;
+    --white: #fff;
+    --light-bg: #fffbf0; /* Very light yellow for sections */
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+}
+
+/* --- Helper Classes --- */
+.bg-yellow {
+    background-color: var(--primary-color) !important;
+}
+
+/* --- Header & Navbar --- */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-bottom: 5px solid var(--white);
+}
+
+.header-title {
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--white) !important;
+}
+
+/* التنسيق للـ Logo Placeholder (الأيقونة) */
+.logo-placeholder {
+    width: 40px;
+    height: 40px;
+    background-color: var(--white);
+    color: var(--secondary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--white);
+    border-bottom: 2px solid var(--white);
+}
+
+/* --- Buttons --- */
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: #1a1e6a;
+    border-color: #1a1e6a;
+}
+
+.btn-outline-light {
+    border-color: var(--white);
+    color: var(--white);
+}
+
+.btn-outline-light:hover {
+    background-color: var(--white);
+    color: var(--primary-color);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-color: #fff;
+}
+
+.hero-illustration {
+    position: relative;
+    max-width: 500px; /* الارتفاع الافتراضي */
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+}
+
+.decorative-element {
+    position: absolute;
+    opacity: 0.6;
+}
+
+/* مواضع العناصر الزخرفية (على الشاشة الكبيرة) */
+.dec-1 { top: 10%; right: 0%; color: #007bff; }
+.dec-2 { top: 30%; left: 0%; color: #17a2b8; }
+.dec-3 { bottom: 0%; right: 5%; color: #ffc107; }
+
+/* --- Course Section --- */
+.section-title {
+    font-size: 2.2rem;
+    color: var(--secondary-color);
+}
+
+.course-card {
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-icon {
+    display: inline-block;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+}
+
+.course-title {
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.course-details li {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+/* --- Booking & Calendar Section --- */
+.bg-light-yellow {
+    background-color: #fff9e6; /* Specific light yellow for booking */
+}
+
+.calendar-container {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.calendar-container .card-header {
+    background-color: var(--secondary-color) !important;
+}
+
+.table-calendar {
+    font-size: 0.9rem;
+    table-layout: fixed;
+}
+
+.table-calendar th, .table-calendar td {
+    text-align: center;
+    padding: 12px 5px;
+    width: 14.28%; /* 7 columns */
+}
+
+.table-calendar td:hover {
+    background-color: rgba(46, 49, 146, 0.1);
+    cursor: pointer;
+}
+
+.table-calendar td.bg-primary {
+    background-color: var(--secondary-color) !important;
+    border-radius: 5px;
+}
+
+/* --- Footer Section --- */
+.main-footer {
+    border-top: 5px solid var(--white);
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.social-links a {
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+/* --- Media Queries (التجاوب) --- */
+@media (max-width: 992px) {
+    .header-title { font-size: 1.6rem; }
+    .hero-title { font-size: 2rem; }
+    .hero-illustration { max-width: 400px; }
+    .dec-1, .dec-2, .dec-3 { display: none; } /* إخفاء الزخرفة على الأجهزة اللوحية */
+}
+
+@media (max-width: 576px) {
+    .hero-title { font-size: 1.6rem; }
+    .hero-illustration { max-width: 300px; }
+}
